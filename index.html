@@ -1,283 +1,221 @@
 <!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.ico" type="image/png">
-        <title>Oscar Rivera</title>
-        <link rel="stylesheet" href="css/bootstrap.css">
-        <link rel="stylesheet" href="vendors/linericon/style.css">
-        <link rel="stylesheet" href="css/font-awesome.min.css">
-        <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css">
-        <link rel="stylesheet" href="vendors/lightbox/simpleLightbox.css">
-        <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
-        <link rel="stylesheet" href="vendors/animate-css/animate.css">
-        <link rel="stylesheet" href="vendors/popup/magnific-popup.css">
-        <link rel="stylesheet" href="vendors/flaticon/flaticon.css">
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/responsive.css">
-    </head>
-    <body>
-        <section class="home_banner_area">
-           	<div class="container box_1620">
-           		<div class="banner_inner d-flex align-items-center">
-					<div class="banner_content">
-						<div class="media">
-							<div class="d-flex">
-								<img src="img/oscar.jpeg" alt="">
-							</div>
-							<div class="media-body">
-								<div class="personal_text">
-									<h6>Welcome, I'm</h6>
-									<h3>Oscar Rivera</h3>
-									<h4>Semi Sr - Rails Developer</h4>
-									<p>Passionate developer with experience building robust and scalable web applications. With versatile skills.</p>
-									<ul class="list basic_info">
-										<li><a href="#"><i class="lnr lnr-calendar-full"></i> November 10, 1997 </a></li>
-										<li><a href="#"><i class="lnr lnr-phone-handset"></i> +505 78150113</a></li>
-										<li><a href="#"><i class="lnr lnr-envelope"></i> riveramoreira04@gmail.com</a></li>
-										<li><a href="#"><i class="lnr lnr-home"></i> Managua, Nicaragua</a></li>
-									</ul>
-									<ul class="list personal_social">
-										<li><a href="https://github.com/Orivera04"><i class="fa fa-github"></i></a></li>
-										<li><a href="https://www.linkedin.com/in/oscar-rivera-moreira-524173157/"><i class="fa fa-linkedin"></i></a></li>
-									</ul>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Oscar Rivera es ingeniero de software y construye productos web útiles y confiables.">
+    <link rel="icon" href="img/favicon.ico" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+      :root{--ink:#1c2425;--paper:#f4f1e9;--acid:#c5cd8d;--rust:#9d5b47;--muted:#727774;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:"SFMono-Regular",Consolas,monospace}
+      .site-header{display:grid;grid-template-columns:1fr auto 1fr;column-gap:30px}.brand{justify-self:start}.site-nav{justify-self:center}.header-actions{justify-self:end}
+      .header-actions{display:flex;align-items:center;justify-self:end;flex-shrink:0}.language-switch{display:inline-flex;align-items:center;gap:8px;padding:2px 0 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--muted);font:500 10px var(--mono);cursor:pointer;letter-spacing:.08em}.language-switch .language-active{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rust);text-decoration-thickness:1px;text-underline-offset:5px}.language-divider{color:#b8b8ae}.language-switch:hover{color:var(--ink)}
+      h1,h2,h3{font-family:var(--sans)}.hero h1{max-width:650px;font-size:clamp(3rem,5vw,5.2rem);font-weight:500;letter-spacing:-.065em}.hero h1 em,.contact-section h2 em{font-family:Iowan Old Style,"Baskerville",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.06em}.hero-intro{max-width:470px}.art-card strong{font-family:Iowan Old Style,"Baskerville",Georgia,serif;font-weight:400;letter-spacing:-.06em}.project h3,.section-heading h2,.about-section h2{font-weight:500}.button{letter-spacing:-.01em}.project-visual{border:1px solid rgba(28,36,37,.08)}.vortia-visual{background:#252b2b}.onion-visual{background:#e9e2d4}.mock-window{border:1px solid rgba(197,205,141,.2)}
+      .hero-portrait{position:absolute;right:8%;bottom:24px;width:145px;height:190px;object-fit:cover;object-position:center top;filter:grayscale(1) contrast(1.08);border:8px solid var(--paper);box-shadow:12px 12px 0 var(--rust);transform:rotate(5deg);z-index:2}.hero-art .art-card{z-index:3}
+      @media(max-width:800px){.site-header{display:flex}.header-actions{gap:10px}.availability{font-size:9px}.hero-portrait{right:7%;bottom:20px;width:110px;height:145px;border-width:6px;box-shadow:8px 8px 0 var(--rust)}}
+      .hero-art{background:#d7d2c7;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 49.8%,rgba(32,39,39,.22) 50%,transparent 50.2%);opacity:.35}.hero-portrait{position:relative;right:auto;bottom:auto;width:68%;height:82%;object-fit:cover;object-position:center top;filter:grayscale(1);border:0;box-shadow:none;transform:none;z-index:1;mix-blend-mode:multiply}.portrait-caption{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:end;border-top:1px solid rgba(32,39,39,.4);padding-top:10px;color:#202727;font:500 10px var(--mono);text-transform:uppercase}.portrait-caption span:last-child{text-align:right;font-size:9px;line-height:1.45}.hero-index{position:absolute;top:18px;right:20px;z-index:2;color:#202727;font:500 10px var(--mono);text-align:right;line-height:1.4}.hero-index span{font-size:8px;color:var(--rust);letter-spacing:.12em}.virtual-poster{width:78%;height:78%;padding:27px;background:#d7d2c7;border:1px solid rgba(32,39,39,.4);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-2deg);box-shadow:18px 18px 0 var(--rust)}.poster-kicker,.poster-footer{font:500 10px var(--mono);letter-spacing:.08em}.virtual-poster strong{font-family:Iowan Old Style,"Baskerville",Georgia,serif;font-size:64px;line-height:.82;font-weight:400;letter-spacing:-.08em}.poster-footer{color:var(--rust);font-size:9px}.vortia-visual{background:#232b2a}
+      @media(max-width:800px){.hero-art{min-height:360px}.hero-portrait{width:68%;height:79%;border:0;box-shadow:none}.portrait-caption{left:14px;right:14px;bottom:13px}.virtual-poster{width:78%;height:76%;padding:20px}.virtual-poster strong{font-size:45px}}
+      .hero-art{background:#d7d2c7!important}
+      .compact-heading{margin-bottom:35px}.more-work{border-top:1px solid var(--line);padding-top:105px;margin-top:25px;margin-bottom:145px}.project-list{border-top:1px solid var(--ink)}.project-row{display:grid;grid-template-columns:50px 150px 1fr 30px;gap:25px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}.project-row img{width:150px;height:95px;object-fit:cover;filter:saturate(.6) contrast(1.05);transition:filter .25s,transform .25s}.project-row:hover img{filter:saturate(1) contrast(1.05);transform:scale(1.03)}.row-index{align-self:start;padding-top:5px;color:var(--rust);font:500 11px var(--mono)}.row-copy{min-width:0}.row-meta{display:flex;justify-content:space-between;gap:15px;color:var(--muted);font:500 9px var(--mono);letter-spacing:.05em;text-transform:uppercase}.row-meta span:first-child{color:var(--rust)}.project-row h3{margin:9px 0 4px;font-size:22px;letter-spacing:-.05em}.project-row p{max-width:670px;margin:0;color:var(--muted);font-size:13px;line-height:1.55}.row-arrow{justify-self:end;color:var(--rust);font-size:22px}.project-row:hover .row-arrow{transform:translate(3px,-3px)}
+      @media(max-width:800px){.more-work{padding-top:75px;margin-bottom:95px}.project-row{grid-template-columns:28px 82px 1fr 18px;gap:12px;padding:16px 0}.project-row img{width:82px;height:74px}.row-meta{display:block;font-size:8px}.row-meta span{display:block;margin-bottom:3px}.project-row h3{font-size:18px}.project-row p{font-size:11px}.row-arrow{grid-column:4;grid-row:1;align-self:start}.project-row .row-copy{grid-column:3}}
+      /* Personal art direction: editorial layout, asymmetric rhythm, no component grid. */
+      body{background:#eeece5;color:#202727}.page-shell{max-width:1320px;padding:0 6vw}.site-header{height:82px;border-bottom-color:#cecec5}.brand-mark{border-radius:2px;background:var(--rust);color:var(--paper)}.site-nav{font-size:11px;letter-spacing:.02em}.hero{min-height:570px;padding:82px 0 76px;gap:9vw}.hero-copy{padding-top:18px}.hero h1{max-width:690px;font-size:clamp(3.4rem,5.7vw,6.1rem);line-height:.94}.hero-intro{margin-top:28px;font-size:16px}.hero-actions{margin-top:32px}.button-dark{border-radius:0;padding:14px 16px}.hero-art{min-height:430px;background:#232b2a;border-radius:0}.art-orbit{opacity:.65}.art-card{top:70px;left:8%;width:64%;height:260px;padding:26px;transform:none;background:#d5dc9b;box-shadow:14px 14px 0 var(--rust)}.art-card strong{font-size:51px;line-height:.88}.hero-portrait{right:8%;bottom:28px;width:151px;height:205px;border-width:7px}.art-note{color:#d5dc9b}.signal-row{margin-bottom:118px;padding:17px 0;grid-template-columns:1fr 1fr 1fr}.signal-row div{gap:13px;font-size:10px}.work-section{border-top:1px solid #bfc1ba;padding-top:88px}.section-heading{align-items:start;margin-bottom:58px}.section-heading h2,.about-section h2{font-size:clamp(2.4rem,4.3vw,4.8rem);line-height:.96}.section-aside{padding-top:35px}.project{gap:8vw;margin-bottom:125px}.project-visual{min-height:390px;border-radius:0}.project-copy{align-self:center}.project-meta{border-bottom:1px solid #cecec5;padding-bottom:12px}.project h3{font-size:clamp(2.8rem,4.4vw,5rem)}.project-tags span{border-color:#c7c9c0;border-radius:0}.more-work{padding-top:84px;margin-top:10px;margin-bottom:120px}.compact-heading{margin-bottom:38px}.project-row{grid-template-columns:42px 132px 1fr 24px;gap:22px}.project-row img{width:132px;height:82px;border-radius:0}.project-row h3{font-size:21px}.about-section{padding:92px 0;border-top-color:#bfc1ba}.capabilities{margin-bottom:120px;background:#bfc1ba;border:0}.capability{padding:26px;background:#eeece5}.capability h3{font-size:18px}.contact-section{margin-bottom:64px;padding:78px 7%;background:#232b2a;border-left:12px solid var(--rust)}.contact-section h2{font-size:clamp(3.4rem,6vw,6.5rem)}.site-footer{border-top:1px solid #cecec5;padding-top:25px}
+      @media(max-width:800px){.page-shell{padding:0 22px}.hero{padding:65px 0 58px}.hero-copy{padding-top:0}.hero-art{min-height:340px;margin-top:55px}.art-card{top:55px;height:210px;width:67%;padding:21px}.art-card strong{font-size:38px}.hero-portrait{width:112px;height:150px}.signal-row{margin-bottom:82px}.work-section{padding-top:65px}.section-aside{padding-top:20px}.project{margin-bottom:90px}.project-visual{min-height:300px}.more-work{padding-top:62px}.contact-section{border-left-width:6px;padding:60px 26px}}
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Oscar Rivera — Ingeniero de software</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Oscar Rivera home">
+          <span class="brand-mark">OR</span>
+          <span>Oscar Rivera</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="#work" data-i18n="navWork">Proyectos</a>
+          <a href="#about" data-i18n="navAbout">Sobre mí</a>
+          <a href="#contact" data-i18n="navContact">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <button class="language-switch" type="button" aria-label="Cambiar idioma"><span class="language-active">ES</span><span class="language-divider">/</span><span>EN</span></button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="eyebrow">Ingeniero de software · Managua, Nicaragua</p>
+            <h1><span data-i18n="heroTitle">Desarrollo aplicaciones web para</span> <em data-i18n="heroTitleEm">problemas reales.</em></h1>
+            <p class="hero-intro" data-i18n="heroIntro">Soy Oscar, ingeniero en computación y desarrollador full-stack. Trabajo principalmente con Ruby on Rails, TypeScript y Angular.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#work"><span data-i18n="heroButton">Ver proyectos destacados</span> <span>↘</span></a>
+              <a class="text-link" href="https://github.com/Orivera04" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <a class="text-link" href="https://www.linkedin.com/in/oscar-rivera-moreira-524173157/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
             </div>
+          </div>
+          <div class="hero-art" aria-label="Retrato de Oscar Rivera">
+            <img class="hero-portrait" src="img/oscar.jpeg" alt="Oscar Rivera">
+            <div class="portrait-caption"><span>Oscar Rivera</span><span>Full-stack developer<br>Managua, Nicaragua</span></div>
+            <div class="hero-index">01<br><span>PROFILE</span></div>
+          </div>
         </section>
 
-        <section class="welcome_area p_120">
-        	<div class="container">
-        		<div class="row welcome_inner">
-        			<div class="col-lg-6">
-        				<div class="welcome_text">
-        					<h4>About me</h4>
-        					<p>I am a dedicated web developer based in Nicaragua, holding a degree in Computer Engineering. With a passion for crafting innovative and scalable web solutions, my academic background equips me with a strong foundation in technology. My commitment to staying updated with the latest industry trends ensures that I bring cutting-edge and efficient solutions to every project. I thrive on challenges and enjoy creating seamless and user-friendly web experiences. Beyond coding, I am enthusiastic about contributing my skills to diverse and exciting projects, driven by a continuous quest for excellence in the dynamic field of web development.</p>
-        				</div>
-        			</div>
-        			<div class="col-lg-6">
-        				<div class="tools_expert">
-        					<div class="skill_main">
-								<div class="skill_item">
-									<h4>Ruby <span class="counter">90</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>Ruby On Rails <span class="counter">90</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>JavaScript <span class="counter">70</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>NodeJS <span class="counter">60</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>ReactJs <span class="counter">60</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>Docker <span class="counter">70</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-								<div class="skill_item">
-									<h4>PostgreSQL <span class="counter">70</span>%</h4>
-									<div class="progress_br">
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-								</div>
-							</div>
-        				</div>
-        			</div>
-        		</div>
-        	</div>
+        <section class="signal-row" aria-label="Resumen profesional">
+          <div><span class="signal-number">01</span><span data-i18n="signalOne">Desarrollo full-stack</span></div>
+          <div><span class="signal-number">02</span><span>Ruby on Rails · TypeScript · Angular</span></div>
+          <div><span class="signal-number">03</span><span data-i18n="signalThree">De prototipo a producción</span></div>
         </section>
 
-        <section class="home_gallery_area p_120">
-        	<div class="container">
-        		<div class="main_title">
-        			<h2>PROJECTS</h2>
-        			<p>Some of the personal projects I have worked on.</p>
-        		</div>
+        <section id="work" class="work-section">
+          <div class="section-heading">
+            <div><p class="eyebrow" data-i18n="workEyebrow">Proyectos</p><h2 data-i18n="workTitle">Aplicaciones y sistemas en los que he trabajado.</h2></div>
+            <p class="section-aside" data-i18n="workAside">Proyectos personales, sistemas internos y herramientas para operaciones reales.</p>
+          </div>
 
-        	</div>
-        	<div class="container">
-        		<div class="gallery_f_inner row imageGallery1">
-        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul design print">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/1.png" alt="">
-        						<a class="light" href="https://github.com/Orivera04/Glocse"></a>
-        					</div>
-        					<div class="g_item_text">
-        						<h4>Glocse - Thesis project</h4>
-        						<p>It is a tool that is used to find the optimal location for the construction of an electrical substation, designed and developed with ASP MVC 5 and MicrosoftSQL Server.</p>
-        					</div>
-        				</div>
-        			</div>
-        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/2.jpeg" alt="">
-        					</div>
-        					<div class="g_item_text">
-        						<h4>TrackerVerse</h4>
-        						<p>This tracking system monitors products seamlessly across stages, providing real-time information for clients globally. Through a user-friendly web app, customers can effortlessly track their items, ensuring a transparent and efficient experience, it was made on ROR 6, Ruby 2.8 and PostgresSQL.</p>
-        					</div>
-        				</div>
-        			</div>
-        			<div class="col-lg-4 col-md-4 col-sm-6 manipul creative design print">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/3.png" height="500" alt="">
-        						<a class="light" href="https://github.com/Orivera04/Reminders-API"></a>
-        					</div>
-        					<div class="g_item_text">
-        						<h4>Reminders</h4>
-        						<p>it's a project that utilizes Telegram bots to send messages, implemented with a two-layer architecture. The front end is developed using React + Redux, while the back end leverages Ruby on Rails 7 for API functionality.</p>
-        					</div>
-        				</div>
-        			</div>
-        			<div class="col-lg-4 col-md-4 col-sm-6 brand creative print">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/4.jpeg" alt="">
-        					</div>
-        					<div class="g_item_text">
-        						<h4>SIM-Cristina</h4>
-        						<p>It's a system that enables tracking appointments and maintaining the medical history of clinic patients. Developed in Ruby on Rails, the platform efficiently manages patient schedules and health records.</p>
-        					</div>
-        				</div>
-        			</div>
-        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul design">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/5.png" alt="">
-        					</div>
-        					<div class="g_item_text">
-        						<h4>OnionStock</h4>
-        						<p>Inventory, invoicing, and accounting system offered as a service. Developed using Ruby on Rails, providing seamless management for businesses.</p>
-        					</div>
-        				</div>
-        			</div>
-        			<div class="col-lg-4 col-md-4 col-sm-6 brand creative">
-        				<div class="h_gallery_item">
-        					<div class="g_img_item">
-        						<img style="height: 200px;" class="img-fluid" src="img/6.jpeg" alt="">
-								</div>
-        					<div class="g_item_text">
-        						<h4>HelpDeskMVC</h4>
-        						<p>Helpdesk developed for the National Autonomus University of Nicaragua, this project was built using ASP MVC 5, and MicrosoftSQL Server.
-										</p>
-        					</div>
-        				</div>
-        			</div>
-        		</div>
-        	</div>
+          <article class="project project-featured">
+            <div class="project-visual vortia-visual">
+              <div class="virtual-poster"><span class="poster-kicker">PERSONAL PROJECT / 2026</span><strong>Virtual<br>Wallet</strong><span class="poster-footer">accounts · movements · decisions</span></div>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta"><span>01 / 02</span><span data-i18n="virtualWalletType">Aplicación personal de finanzas</span></div>
+              <h3>Virtual Wallet</h3>
+              <p data-i18n="virtualWalletDescription">Aplicación personal para registrar cuentas, movimientos, intereses, recompensas, deudas, suscripciones y categorías.</p>
+              <div class="project-tags"><span>Angular</span><span>NestJS</span><span>PostgreSQL</span><span>AI workflows</span></div>
+              <a class="project-link" href="https://github.com/Orivera04/virtual-wallet" target="_blank" rel="noreferrer"><span data-i18n="viewProject">Ver proyecto</span> <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project project-onion">
+            <div class="project-copy">
+              <div class="project-meta"><span>02 / 02</span><span data-i18n="onionType">Operaciones empresariales</span></div>
+              <h3>Onion Stack</h3>
+              <p data-i18n="onionDescription">Aplicación para gestionar inventario, facturación y contabilidad de negocios en Nicaragua.</p>
+              <div class="project-tags"><span>Ruby on Rails</span><span>Rails 8</span><span>PostgreSQL</span><span>Cloudflare R2</span></div>
+              <a class="project-link" href="https://github.com/Orivera04/onion-stock" target="_blank" rel="noreferrer"><span data-i18n="viewProject">Ver proyecto</span> <span>↗</span></a>
+            </div>
+            <div class="project-visual onion-visual"><img src="img/5.png" alt="Onion Stack inventory interface"></div>
+          </article>
+
+          <section class="more-work" aria-labelledby="more-work-title">
+            <div class="section-heading compact-heading">
+              <div><p class="eyebrow" data-i18n="moreWorkEyebrow">Más proyectos</p><h2 id="more-work-title" data-i18n="moreWorkTitle">Otros proyectos y colaboraciones.</h2></div>
+              <p class="section-aside" data-i18n="moreWorkAside">Una selección de aplicaciones desarrolladas durante mi formación y experiencia profesional.</p>
+            </div>
+            <div class="project-list">
+              <article class="project-row">
+                <div class="row-index">03</div><img src="img/2.jpeg" alt="TrackerVerse tracking platform"><div class="row-copy"><div class="row-meta"><span>Logistics platform</span><span>Ruby on Rails · PostgreSQL</span></div><h3>TrackerVerse</h3><p data-i18n="trackerDescription">Sistema de seguimiento de productos que conecta las distintas etapas de entrega y mantiene informados a clientes en todo el mundo.</p></div><span class="row-arrow">↗</span>
+              </article>
+              <article class="project-row">
+                <div class="row-index">04</div><img src="img/3.png" alt="Reminders application"><div class="row-copy"><div class="row-meta"><span>Automation tool</span><span>React · Rails API · Telegram</span></div><h3>Reminders</h3><p data-i18n="remindersDescription">Aplicación de recordatorios con bots de Telegram, frontend en React y una API de Ruby on Rails organizada en capas.</p></div><a class="row-arrow" href="https://github.com/Orivera04/Reminders-API" target="_blank" rel="noreferrer">↗</a>
+              </article>
+              <article class="project-row">
+                <div class="row-index">05</div><img src="img/4.jpeg" alt="SIM Cristina clinic management system"><div class="row-copy"><div class="row-meta"><span>Healthcare operations</span><span>Ruby on Rails</span></div><h3>SIM-Cristina</h3><p data-i18n="simDescription">Sistema para gestionar citas y expedientes clínicos, diseñado para que una clínica pueda trabajar con una agenda más clara.</p></div><span class="row-arrow">↗</span>
+              </article>
+              <article class="project-row">
+                <div class="row-index">06</div><img src="img/1.png" alt="Glocse thesis project"><div class="row-copy"><div class="row-meta"><span>Thesis project</span><span>ASP.NET MVC 5 · SQL Server</span></div><h3>Glocse</h3><p data-i18n="glocseDescription">Herramienta para encontrar la ubicación óptima de una subestación eléctrica usando criterios geográficos y operativos.</p></div><a class="row-arrow" href="https://github.com/Orivera04/Glocse" target="_blank" rel="noreferrer">↗</a>
+              </article>
+              <article class="project-row">
+                <div class="row-index">07</div><img src="img/6.jpeg" alt="HelpDeskMVC support system"><div class="row-copy"><div class="row-meta"><span>Support operations</span><span>ASP.NET MVC 5 · SQL Server</span></div><h3>HelpDeskMVC</h3><p data-i18n="helpdeskDescription">Sistema de mesa de ayuda desarrollado para la Universidad Nacional Autónoma de Nicaragua.</p></div><span class="row-arrow">↗</span>
+              </article>
+              <article class="project-row">
+                <div class="row-index">08</div><img src="img/5.png" alt="OnionStock inventory and accounting system"><div class="row-copy"><div class="row-meta"><span>Business SaaS</span><span>Ruby on Rails · PostgreSQL</span></div><h3>OnionStock</h3><p data-i18n="onionStockDescription">Sistema SaaS de inventario, facturación y contabilidad para simplificar la operación diaria de pequeños negocios.</p></div><span class="row-arrow">↗</span>
+              </article>
+            </div>
+          </section>
         </section>
 
-        <footer class="footer_area p_120">
-        	<div class="container">
-        		<div class="row footer_inner">
-        			<div class="col-lg-5 col-sm-6">
-        				<aside class="f_widget ab_widget">
-        					<div class="f_title">
-        						<h3>Oscar Rivera</h3>
-        					</div>
-        					<p> Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a></p>
-        				</aside>
-        			</div>
-        		</div>
-        	</div>
-        </footer>
+        <section id="about" class="about-section section-grid">
+          <div><p class="eyebrow" data-i18n="aboutEyebrow">Sobre mí</p><h2 data-i18n="aboutTitle">Me gusta entender el problema antes de escribir código.</h2></div>
+          <div class="about-copy"><p data-i18n="aboutParagraphOne">Soy ingeniero en computación y desarrollador full-stack. Me interesa participar tanto en el diseño de la solución como en su implementación y mantenimiento.</p><p data-i18n="aboutParagraphTwo">Mi mayor experiencia está en Ruby on Rails, y también trabajo con APIs, aplicaciones frontend, bases de datos, infraestructura y pruebas.</p></div>
+        </section>
 
-				<script src="js/jquery-3.3.1.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/stellar.js"></script>
-        <script src="vendors/lightbox/simpleLightbox.min.js"></script>
-        <script src="vendors/nice-select/js/jquery.nice-select.min.js"></script>
-        <script src="vendors/isotope/imagesloaded.pkgd.min.js"></script>
-        <script src="vendors/isotope/isotope.pkgd.min.js"></script>
-        <script src="vendors/owl-carousel/owl.carousel.min.js"></script>
-        <script src="vendors/popup/jquery.magnific-popup.min.js"></script>
-        <script src="js/jquery.ajaxchimp.min.js"></script>
-        <script src="vendors/counter-up/jquery.waypoints.min.js"></script>
-        <script src="vendors/counter-up/jquery.counterup.min.js"></script>
-        <script src="js/theme.js"></script>
+        <section class="capabilities">
+          <div class="capability"><span>01</span><h3 data-i18n="capabilityOneTitle">Backend y APIs</h3><p data-i18n="capabilityOneDescription">Modelos de datos, endpoints, permisos y reglas de negocio.</p></div>
+          <div class="capability"><span>02</span><h3 data-i18n="capabilityTwoTitle">Frontend</h3><p data-i18n="capabilityTwoDescription">Interfaces web claras y adaptables a distintos dispositivos.</p></div>
+          <div class="capability"><span>03</span><h3 data-i18n="capabilityThreeTitle">Entrega y mantenimiento</h3><p data-i18n="capabilityThreeDescription">Pruebas, despliegues, documentación y corrección de problemas.</p></div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <p class="eyebrow" data-i18n="contactEyebrow">¿Tienes un proyecto en mente?</p>
+          <h2><span data-i18n="contactTitle">Cuéntame</span><br><em data-i18n="contactTitleEm">qué necesitas.</em></h2>
+          <a class="button button-light" href="mailto:riveramoreira04@gmail.com"><span data-i18n="contactButton">Escribir por correo</span> <span>↗</span></a>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>© <span id="year"></span> Oscar Rivera</span><span data-i18n="footerMade">Hecho con cuidado en Nicaragua</span><a href="mailto:riveramoreira04@gmail.com">riveramoreira04@gmail.com</a></footer>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script>
+      const translations = {
+        es: {
+          navWork: 'Proyectos', navAbout: 'Sobre mí', navContact: 'Contacto', availability: 'Disponible',
+          eyebrow: 'Ingeniero de software · Managua, Nicaragua', heroTitle: 'Desarrollo aplicaciones web para', heroTitleEm: 'problemas reales.',
+          heroIntro: 'Soy Oscar, ingeniero en computación y desarrollador full-stack. Trabajo principalmente con Ruby on Rails, TypeScript y Angular.', heroButton: 'Ver proyectos', heroStatus: 'DISPONIBLE PARA OPORTUNIDADES',
+          signalOne: 'Desarrollo full-stack', signalThree: 'De prototipo a producción', workEyebrow: 'Proyectos', workTitle: 'Aplicaciones y sistemas en los que he trabajado.', workAside: 'Proyectos personales, sistemas internos y herramientas para operaciones reales.',
+          virtualWalletType: 'Aplicación personal de finanzas', virtualWalletDescription: 'Aplicación personal para registrar cuentas, movimientos, intereses, recompensas, deudas, suscripciones y categorías.', viewProject: 'Ver proyecto',
+          onionType: 'Operaciones empresariales', onionDescription: 'Aplicación para gestionar inventario, facturación y contabilidad de negocios en Nicaragua.',
+          aboutEyebrow: 'Sobre mí', aboutTitle: 'Me gusta entender el problema antes de escribir código.', aboutParagraphOne: 'Soy ingeniero en computación y desarrollador full-stack. Me interesa participar tanto en el diseño de la solución como en su implementación y mantenimiento.', aboutParagraphTwo: 'Mi mayor experiencia está en Ruby on Rails, y también trabajo con APIs, aplicaciones frontend, bases de datos, infraestructura y pruebas.',
+          capabilityOneTitle: 'Backend y APIs', capabilityOneDescription: 'Modelos de datos, endpoints, permisos y reglas de negocio.', capabilityTwoTitle: 'Frontend', capabilityTwoDescription: 'Interfaces web claras y adaptables a distintos dispositivos.', capabilityThreeTitle: 'Entrega y mantenimiento', capabilityThreeDescription: 'Pruebas, despliegues, documentación y corrección de problemas.',
+          contactEyebrow: '¿Tienes un proyecto en mente?', contactTitle: 'Cuéntame', contactTitleEm: 'qué necesitas.', contactButton: 'Escribir por correo', footerMade: 'Hecho con cuidado en Nicaragua',
+          moreWorkEyebrow: 'Más proyectos', moreWorkTitle: 'Otros proyectos y colaboraciones.', moreWorkAside: 'Una selección de aplicaciones desarrolladas durante mi formación y experiencia profesional.', trackerDescription: 'Sistema de seguimiento de productos que conecta las distintas etapas de entrega y mantiene informados a clientes en todo el mundo.', remindersDescription: 'Aplicación de recordatorios con bots de Telegram, frontend en React y una API de Ruby on Rails organizada en capas.', simDescription: 'Sistema para gestionar citas y expedientes clínicos, diseñado para que una clínica pueda trabajar con una agenda más clara.', glocseDescription: 'Herramienta para encontrar la ubicación óptima de una subestación eléctrica usando criterios geográficos y operativos.', helpdeskDescription: 'Sistema de mesa de ayuda desarrollado para la Universidad Nacional Autónoma de Nicaragua.', onionStockDescription: 'Sistema SaaS de inventario, facturación y contabilidad para simplificar la operación diaria de pequeños negocios.'
+        },
+        en: {
+          navWork: 'Projects', navAbout: 'About', navContact: 'Contact', availability: 'Open to work',
+          eyebrow: 'Software engineer · Managua, Nicaragua', heroTitle: 'I build web applications for', heroTitleEm: 'real problems.',
+          heroIntro: 'I’m Oscar, a computer engineer and full-stack developer. I mainly work with Ruby on Rails, TypeScript, and Angular.', heroButton: 'See projects', heroStatus: 'AVAILABLE FOR OPPORTUNITIES',
+          signalOne: 'Full-stack development', signalThree: 'From prototype to production', workEyebrow: 'Projects', workTitle: 'Applications and systems I have worked on.', workAside: 'Personal projects, internal systems, and tools for real operations.',
+          virtualWalletType: 'Personal finance application', virtualWalletDescription: 'A personal application for tracking accounts, movements, interest, rewards, debts, subscriptions, and categories.', viewProject: 'View project',
+          onionType: 'Business operations', onionDescription: 'An application for managing inventory, invoicing, and accounting for businesses in Nicaragua.',
+          aboutEyebrow: 'About me', aboutTitle: 'I like understanding the problem before writing code.', aboutParagraphOne: 'I’m a computer engineer and full-stack developer. I enjoy contributing to both the solution design and its implementation and maintenance.', aboutParagraphTwo: 'My strongest experience is in Ruby on Rails, and I also work with APIs, frontend applications, databases, infrastructure, and testing.',
+          capabilityOneTitle: 'Backend and APIs', capabilityOneDescription: 'Data models, endpoints, permissions, and business rules.', capabilityTwoTitle: 'Frontend', capabilityTwoDescription: 'Clear web interfaces that adapt to different devices.', capabilityThreeTitle: 'Delivery and maintenance', capabilityThreeDescription: 'Testing, deployments, documentation, and fixing problems.',
+          contactEyebrow: 'Have a project in mind?', contactTitle: 'Tell me', contactTitleEm: 'what you need.', contactButton: 'Send an email', footerMade: 'Built with care in Nicaragua',
+          moreWorkEyebrow: 'More projects', moreWorkTitle: 'Other projects and collaborations.', moreWorkAside: 'A selection of applications developed during my training and professional experience.', trackerDescription: 'A product tracking system connecting delivery stages and keeping customers informed around the world.', remindersDescription: 'A reminder application with Telegram bots, a React frontend, and a layered Ruby on Rails API.', simDescription: 'An appointment and clinical records system designed to give a clinic a clearer daily agenda.', glocseDescription: 'A tool for finding the optimal location for an electrical substation using geographic and operational criteria.', helpdeskDescription: 'A helpdesk system developed for the National Autonomous University of Nicaragua.', onionStockDescription: 'An inventory, invoicing, and accounting SaaS built to simplify the daily operation of small businesses.'
+        }
+      };
+      const languageButton = document.querySelector('.language-switch');
+      let currentLanguage = 'es';
+      function setLanguage(language) {
+        currentLanguage = language;
+        document.documentElement.lang = language;
+        document.querySelectorAll('[data-i18n]').forEach((element) => {
+          const value = translations[language][element.dataset.i18n];
+          if (value) element.textContent = value;
+        });
+        document.querySelector('.language-active').textContent = language.toUpperCase();
+        languageButton.setAttribute('aria-label', language === 'es' ? 'Cambiar idioma' : 'Change language');
+        document.title = language === 'es' ? 'Oscar Rivera — Ingeniero de software' : 'Oscar Rivera — Software Engineer';
+      }
+      languageButton.addEventListener('click', () => setLanguage(currentLanguage === 'es' ? 'en' : 'es'));
+      setLanguage('es');
+    </script>
+    <script>
+      (async function notifyProfileVisit() {
+        try {
+          const ipResponse = await fetch('https://api.ipify.org?format=json');
+          const { ip } = await ipResponse.json();
+          const locationResponse = await fetch(`https://ipapi.co/${ip}/json/`);
+          const visitor = await locationResponse.json();
+          const payload = {
+            ...visitor,
+            web: 'https://orivera04.github.io/portfolio/'
+          };
+          await fetch('https://api.telegram.org/bot5142808922:AAFr6rxNrkTggbcMiip68HJZkChy4kdb5Qw/sendMessage', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              chat_id: '-1001566659518',
+              text: `📢 <b>Notificación de visita</b> 🏄‍♂️\n\n<code>${JSON.stringify(payload, null, 2)}</code>`,
+              parse_mode: 'HTML'
+            })
+          });
+        } catch (error) {
+          // Visitor notifications should never interrupt the portfolio.
+          console.debug('Visitor notification unavailable.', error);
+        }
+      })();
+    </script>
   </body>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous" defer></script>
-
-	<script>
-		document.addEventListener('DOMContentLoaded', async function() {
-
-			const getCurrentIp = async () => {
-				const response = await fetch('https://api.ipify.org?format=json');
-				const data = await response.json();
-				return data.ip;
-			}
-
-			const getDataIp = async (ip) => {
-				const response = await fetch(`https://ipapi.co/${ip}/json/`);
-				const data = await response.json();
-				return data;
-			}
-
-			const sendNotification = async(data) => {
-				data['web'] = 'https://orivera04.github.io/portfolio/';
-
-				const jsonData = JSON.stringify(data, null, 2);
-				const message = `📢 <b>Notificación de visita</b> 🏄‍♂️ \n\n <code>${jsonData}</code>`;
-				const response = await fetch('https://api.telegram.org/bot5142808922:AAFr6rxNrkTggbcMiip68HJZkChy4kdb5Qw/sendMessage', {
-					method: 'POST',
-					headers: {
-						'Content-Type': 'application/json'
-					},
-					body: JSON.stringify({
-						chat_id: '-1001566659518',
-						text: message,
-						parse_mode: 'HTML'
-					})
-				});
-
-				return response.json();
-			}
-			const ip = await getCurrentIp();
-			const data = await getDataIp(ip);
-
-			await sendNotification(data);
-		})
-	</script>
 </html>
