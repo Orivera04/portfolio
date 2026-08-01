@@ -46,9 +46,9 @@ h1, h2, h3, p { margin-top: 0; }
 
 .hero-art { position: relative; min-height: 430px; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; background: var(--paper-deep); }
 .hero-art::before { position: absolute; inset: 0; content: ""; background: linear-gradient(135deg, transparent 49.8%, rgba(32,39,39,.2) 50%, transparent 50.2%); opacity: .35; }
-.hero-portrait { position: relative; z-index: 1; width: 68%; height: 82%; object-fit: cover; object-position: center top; filter: grayscale(1); mix-blend-mode: multiply; }
-.portrait-caption { position: absolute; z-index: 2; right: 20px; bottom: 18px; left: 20px; display: flex; justify-content: space-between; align-items: end; padding-top: 10px; border-top: 1px solid rgba(32,39,39,.4); color: var(--ink); font: 500 10px/1.45 var(--mono); text-transform: uppercase; }
-.portrait-caption span:last-child { text-align: right; font-size: 9px; }
+.hero-portrait { position: relative; z-index: 1; width: 72%; height: 72%; margin-bottom: 58px; object-fit: cover; object-position: center top; filter: grayscale(1); mix-blend-mode: multiply; }
+.portrait-caption { position: absolute; z-index: 2; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-between; align-items: center; min-height: 58px; padding: 12px 18px; border-top: 1px solid var(--line); background: rgba(238,236,229,.92); color: var(--ink); font: 600 12px/1.2 var(--sans); }
+.portrait-caption span:last-child { text-align: right; font: 500 9px/1.45 var(--mono); text-transform: uppercase; }
 .hero-index { position: absolute; z-index: 2; top: 18px; right: 20px; color: var(--ink); font: 500 10px/1.4 var(--mono); text-align: right; }
 .hero-index span { color: var(--accent); font-size: 8px; letter-spacing: .12em; }
 
@@ -113,8 +113,8 @@ h1, h2, h3, p { margin-top: 0; }
   .hero { display: block; min-height: 0; padding: 64px 0 58px; }
   .hero h1 { font-size: clamp(3rem, 14vw, 5rem); }
   .hero-art { min-height: 360px; margin-top: 52px; }
-  .hero-portrait { width: 68%; height: 79%; }
-  .portrait-caption { right: 14px; bottom: 13px; left: 14px; }
+  .hero-portrait { width: 70%; height: 70%; margin-bottom: 58px; }
+  .portrait-caption { min-height: 58px; padding: 11px 14px; }
   .signal-row { grid-template-columns: 1fr; gap: 13px; margin-bottom: 82px; }
   .work-section { padding-top: 64px; }
   .section-heading { display: block; margin-bottom: 44px; }
